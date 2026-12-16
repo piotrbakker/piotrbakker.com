@@ -37,6 +37,27 @@ document.addEventListener('DOMContentLoaded', function() {
       });
     });
 
+    // Navigate on a horizontal swipe; ignore mostly vertical and multi-finger gestures
+    const swipeArea = modal.querySelector('.modal-body');
+    let swipeStart = null;
+
+    swipeArea.addEventListener('touchstart', function(e) {
+      swipeStart = e.touches.length === 1
+        ? { x: e.touches[0].clientX, y: e.touches[0].clientY }
+        : null;
+    }, { passive: true });
+
+    swipeArea.addEventListener('touchend', function(e) {
+      if (!swipeStart) return;
+
+      const dx = e.changedTouches[0].clientX - swipeStart.x;
+      const dy = e.changedTouches[0].clientY - swipeStart.y;
+      swipeStart = null;
+
+      if (Math.abs(dx) < 50 || Math.abs(dx) <= Math.abs(dy)) return;
+      navigate(group, dx < 0 ? 1 : -1);
+    }, { passive: true });
+
     // Reset index when modal closes
     modal.addEventListener('hidden.bs.modal', function() {
       modalGroups[group].currentIndex = -1;
