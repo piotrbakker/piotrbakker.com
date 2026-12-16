@@ -1,3 +1,27 @@
+- id: "cyclical-screen-03"
+  src: "/assets/img/crater.tools/content.light-app-slide-cyclical-01.png"
+  alt: "Slide displaying three Cyclical iOS app screenshots taken in light mode"
+  description: "Cyclical iOS app screenshots (Light Mode)."
+  background: "gradient-dawn"
+
+- id: "cyclical-screen-04"
+  src: "/assets/img/crater.tools/content.dark-app-slide-cyclical-01.png"
+  alt: "Slide displaying three Cyclical iOS app screenshots taken in dark mode"
+  description: "Cyclical iOS app screenshots (Dark Mode)."
+  background: "gradient-dawn"
+
+- id: "cyclical-screen-01"
+  src: "/assets/img/crater.tools/content.light-app-slide-cyclical-02.png"
+  alt: "Slide displaying three Cyclical iOS app screenshots taken in light mode"
+  description: "Cyclical iOS app screenshots captured on iPhone Duo (Light Mode)."
+  background: "gradient-dawn"
+
+- id: "cyclical-screen-02"
+  src: "/assets/img/crater.tools/content.dark-app-slide-cyclical-02.png"
+  alt: "Slide displaying three Cyclical iOS app screenshots taken in dark mode"
+  description: "Cyclical iOS app screenshots captured on iPhone Duo (Dark Mode)."
+  background: "gradient-dawn"
+
 - id: "calmetric-screen-01"
   src: "/assets/img/crater.tools/content.light-app-slide-calmetric-01.png"
   alt: "Slide displaying three Calmetric iOS app screenshots taken in light mode"
