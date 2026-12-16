@@ -74,6 +74,17 @@ document.addEventListener('DOMContentLoaded', function() {
     modalGroup.currentIndex = index;
   }
 
+  // Move to the previous (-1) or next (+1) item, stopping at either end
+  function navigate(group, step) {
+    const modalGroup = modalGroups[group];
+    if (!modalGroup) return;
+
+    const index = modalGroup.currentIndex + step;
+    if (index < 0 || index >= modalGroup.data.length) return;
+
+    updateModalContent(group, index);
+  }
+
   // Handle keyboard navigation
   document.addEventListener('keydown', function(e) {
     // Find which modal group is currently active
@@ -87,16 +98,12 @@ document.addEventListener('DOMContentLoaded', function() {
 
     if (!activeGroup) return;
 
-    const modalGroup = modalGroups[activeGroup];
-    const currentIndex = modalGroup.currentIndex;
-    const totalItems = modalGroup.data.length;
-
-    if (e.key === 'ArrowLeft' && currentIndex > 0) {
+    if (e.key === 'ArrowLeft') {
       e.preventDefault();
-      updateModalContent(activeGroup, currentIndex - 1);
-    } else if (e.key === 'ArrowRight' && currentIndex < totalItems - 1) {
+      navigate(activeGroup, -1);
+    } else if (e.key === 'ArrowRight') {
       e.preventDefault();
-      updateModalContent(activeGroup, currentIndex + 1);
+      navigate(activeGroup, 1);
     }
   });
 
