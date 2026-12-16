@@ -93,6 +93,18 @@
   }
 }
 
+.modal-body-fixed {
+  flex: none;
+  height: 75vh;
+}
+
+.modal-footer-fill {
+  flex: 1 1 0;
+  min-height: 0;
+  overflow-y: auto;
+  align-items: flex-start;
+}
+
 .modal-bg-primary {
   background-color: $color-bg-primary-light;
 
