@@ -20,8 +20,14 @@ Single modal for viewing images with keyboard navigation support.
           <i class="ph-bold ph-x"></i>
         </button>
       </div>
-      <div class="modal-body p-4 d-flex justify-content-center align-items-center">
+      <div class="modal-body position-relative p-4 d-flex justify-content-center align-items-center">
         <img class="img-fluid rounded-3" style="max-height: 75vh; max-width: 100%; height: auto; width: auto; object-fit: contain;" alt="" src="" data-modal-content="image">
+        <button type="button" class="position-absolute top-50 start-0 translate-middle-y ms-3 rounded-circle border-0 d-inline-flex-center btn-size-md btn-hover btn-label-md btn-bg-monochrome btn-label-monochrome" data-modal-nav="-1" aria-label="Previous image">
+          <i class="ph-bold ph-caret-left"></i>
+        </button>
+        <button type="button" class="position-absolute top-50 end-0 translate-middle-y me-3 rounded-circle border-0 d-inline-flex-center btn-size-md btn-hover btn-label-md btn-bg-monochrome btn-label-monochrome" data-modal-nav="1" aria-label="Next image">
+          <i class="ph-bold ph-caret-right"></i>
+        </button>
       </div>
       <div class="modal-footer border-0 justify-content-center padding-modal-footer">
         <p class="text-center text-style-primary text-monospaced" data-modal-content="description"></p>

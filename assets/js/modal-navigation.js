@@ -30,6 +30,13 @@ document.addEventListener('DOMContentLoaded', function() {
       });
     });
 
+    // Set up previous and next buttons
+    modal.querySelectorAll('[data-modal-nav]').forEach(button => {
+      button.addEventListener('click', function() {
+        navigate(group, parseInt(this.dataset.modalNav));
+      });
+    });
+
     // Reset index when modal closes
     modal.addEventListener('hidden.bs.modal', function() {
       modalGroups[group].currentIndex = -1;
@@ -69,6 +76,12 @@ document.addEventListener('DOMContentLoaded', function() {
       } else if (contentType === 'body') {
         element.innerHTML = item[contentType] || '';
       }
+    });
+
+    // Hide previous and next buttons that would move past either end
+    modal.querySelectorAll('[data-modal-nav]').forEach(button => {
+      const target = index + parseInt(button.dataset.modalNav);
+      button.classList.toggle('invisible', target < 0 || target >= modalGroup.data.length);
     });
 
     modalGroup.currentIndex = index;
