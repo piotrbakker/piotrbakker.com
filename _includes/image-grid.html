@@ -14,10 +14,10 @@ Image Grid Include
         {% if image.dark_src %}
           <picture>
             <source srcset="{{ image.dark_src }}" media="(prefers-color-scheme: dark)">
-            <img class="img-fluid {{ include.classes | default: 'rounded-3' }}" alt="{{ image.alt }}" src="{{ image.src }}">
+            <img class="img-fluid {{ include.classes | default: 'rounded-3' }}" loading="lazy" alt="{{ image.alt }}" src="{{ image.src }}">
           </picture>
         {% else %}
-          <img class="img-fluid {{ include.classes | default: 'rounded-3' }}" alt="{{ image.alt }}" src="{{ image.src }}">
+          <img class="img-fluid {{ include.classes | default: 'rounded-3' }}" loading="lazy" alt="{{ image.alt }}" src="{{ image.src }}">
         {% endif %}
       </div>
     {% endfor %}
