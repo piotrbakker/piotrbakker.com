@@ -131,6 +131,15 @@
     src: "/assets/img/wizehire.com/content.light-wizehire-project-cover.png"
     dark_src: "/assets/img/wizehire.com/content.dark-wizehire-project-cover.png"
     alt: "Cropped screenshot of Wizehire's organization details page"
+  screenshots:
+    - src: "/assets/img/wizehire.com/content.wizehire-project-screenshot-01.png"
+      alt: "Screenshot of the Wizehire.com dashboard taken at the start of the project"
+    - src: "/assets/img/wizehire.com/content.wizehire-project-screenshot-02.png"
+      alt: "Screenshot of the Wizehire.com candidate screening page taken at the start of the project"
+    - src: "/assets/img/wizehire.com/content.wizehire-project-screenshot-03.png"
+      alt: "Screenshot of the Wizehire.com blank e-mail template editor taken at the start of the project"
+    - src: "/assets/img/wizehire.com/content.wizehire-project-screenshot-04.png"
+      alt: "Screenshot of the Wizehire.com new e-mail template editor taken at the start of the project"
   sketches:
     - src: "/assets/img/wizehire.com/content.light-wizehire-project-sketch-01.png"
       dark_src: "/assets/img/wizehire.com/content.dark-wizehire-project-sketch-01.png"
