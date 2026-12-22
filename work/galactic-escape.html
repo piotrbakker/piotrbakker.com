@@ -62,23 +62,12 @@ og_image: "https://piotrbakker.com/assets/img/galacticesc.com/content.galactic-e
           </div>
           <div class="row justify-content-center">
             <div class="col">
-              <figure class="figure mb-5">
-                <div class="row gx-4 gx-xl-5 gy-4 gy-xl-5">
-                  <div class="col-6">
-                    <img class="img-fluid rounded-3 image-brightness-dimmed" alt="Animated GIF used for gameplay exploration created in Adobe After Effects" src="/assets/img/galacticesc.com/content.galactic-escape-project-gif-01.gif">
-                  </div>
-                  <div class="col-6">
-                    <img class="img-fluid rounded-3 image-brightness-dimmed" alt="Animated GIF used for gameplay exploration created in Adobe After Effects" src="/assets/img/galacticesc.com/content.galactic-escape-project-gif-02.gif">
-                  </div>
-                  <div class="col-6">
-                    <img class="img-fluid rounded-3 image-brightness-dimmed" alt="Animated GIF used for gameplay exploration created in Adobe After Effects" src="/assets/img/galacticesc.com/content.galactic-escape-project-gif-03.gif">
-                  </div>
-                  <div class="col-6">
-                    <img class="img-fluid rounded-3 image-brightness-dimmed" alt="Animated GIF used for gameplay exploration created in Adobe After Effects" src="/assets/img/galacticesc.com/content.galactic-escape-project-gif-04.gif">
-                  </div>
-                </div>
-                <figcaption class="figure-caption text-center mt-3 text-style-primary text-monospaced">Animated GIFs used for gameplay exploration created in Adobe After Effects.</figcaption>
-              </figure>
+              {% include image-grid.html
+                 columns="col-6"
+                 margins="mb-5"
+                 images=galactic-escape_project.animations
+                 classes="rounded-3 image-brightness-dimmed"
+                 caption="Animated GIFs used for gameplay exploration created in Adobe After Effects." %}
             </div>
           </div>
           <div class="row justify-content-center">

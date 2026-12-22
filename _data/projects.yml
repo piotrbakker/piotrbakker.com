@@ -441,6 +441,15 @@
   cover:
     src: "/assets/img/galacticesc.com/content.galactic-escape-project-cover.png"
     alt: "Cropped screenshot of Galactic Escape app icon and top shelf image on the Apple TV Home Screen"
+  animations:
+    - src: "/assets/img/galacticesc.com/content.galactic-escape-project-gif-01.gif"
+      alt: "Animated GIF used for gameplay exploration created in Adobe After Effects"
+    - src: "/assets/img/galacticesc.com/content.galactic-escape-project-gif-02.gif"
+      alt: "Animated GIF used for gameplay exploration created in Adobe After Effects"
+    - src: "/assets/img/galacticesc.com/content.galactic-escape-project-gif-03.gif"
+      alt: "Animated GIF used for gameplay exploration created in Adobe After Effects"
+    - src: "/assets/img/galacticesc.com/content.galactic-escape-project-gif-04.gif"
+      alt: "Animated GIF used for gameplay exploration created in Adobe After Effects"
 
 - id: "digitalchefs"
   heading: "Digital Chefs"
