@@ -35,7 +35,7 @@ description: "A collection of product design work including web and mobile apps,
   {% include image-modal.html group="gallery" modal_id="imageModal" %}
 
   <script type="application/json" data-modal-content="gallery">
-    {% include modal-content-json.html items=site.data.screens fields="src,alt,description" %}
+    {{ site.data.screens | jsonify }}
   </script>
 
 </main>
