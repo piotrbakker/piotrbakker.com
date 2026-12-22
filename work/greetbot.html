@@ -37,13 +37,13 @@ og_image: "https://piotrbakker.com/assets/img/greet.bot/content.light-greetbot-p
     <div class="row justify-content-center mt-2 mt-lg-4">
       <div class="col">
         <div class="p-4 p-lg-5 content-bg-dotted">
-          <figure class="figure mb-5">
-            <picture>
-              <source srcset="/assets/img/greet.bot/content.dark-greetbot-project-wireframe-01.png" media="(prefers-color-scheme: dark)">
-              <img class="img-fluid rounded-3" alt="Wireframe of GreetBot’s conversational interface used for collaboration with the engineering team" src="/assets/img/greet.bot/content.light-greetbot-project-wireframe-01.png">
-            </picture>
-            <figcaption class="figure-caption text-center mt-3 text-style-primary text-monospaced">Wireframe of GreetBot’s conversational interface used for collaboration with the engineering team.</figcaption>
-          </figure>
+          {% include figure.html
+             src="/assets/img/greet.bot/content.light-greetbot-project-wireframe-01.png"
+             dark_src="/assets/img/greet.bot/content.dark-greetbot-project-wireframe-01.png"
+             alt="Wireframe of GreetBot’s conversational interface used for collaboration with the engineering team"
+             classes="rounded-3"
+             margins="mb-5"
+             caption="Wireframe of GreetBot’s conversational interface used for collaboration with the engineering team." %}
           <div class="row justify-content-center">
             <div class="col">
               <figure class="figure mb-5">
@@ -77,13 +77,12 @@ og_image: "https://piotrbakker.com/assets/img/greet.bot/content.light-greetbot-p
               </figure>
             </div>
           </div>
-          <figure class="figure">
-            <picture>
-              <source srcset="/assets/img/greet.bot/content.dark-greetbot-screenshot-slack-app.png" media="(prefers-color-scheme: dark)">
-              <img class="img-fluid rounded-3" alt="Screenshot of GreetBot’s conversational interface on Slack." src="/assets/img/greet.bot/content.light-greetbot-screenshot-slack-app.png">
-            </picture>
-            <figcaption class="figure-caption text-center mt-3 text-style-primary text-monospaced">Screenshot of GreetBot’s conversational interface deployed in production (Slack desktop client).</figcaption>
-          </figure>
+          {% include figure.html
+             src="/assets/img/greet.bot/content.light-greetbot-screenshot-slack-app.png"
+             dark_src="/assets/img/greet.bot/content.dark-greetbot-screenshot-slack-app.png"
+             alt="Screenshot of GreetBot’s conversational interface on Slack."
+             classes="rounded-3"
+             caption="Screenshot of GreetBot’s conversational interface deployed in production (Slack desktop client)." %}
         </div>
       </div>
     </div>
@@ -105,10 +104,12 @@ og_image: "https://piotrbakker.com/assets/img/greet.bot/content.light-greetbot-p
     <div class="row justify-content-center mt-2 mt-lg-4">
       <div class="col">
         <div class="p-4 p-lg-5 content-bg-dotted">
-          <figure class="figure">
-              <img class="img-fluid rounded-3 image-mask-gradient" alt="Screenshot of a blog post on https://slack.com/blog listing GreetBot among fastest-growing Slack apps of 2018" src="/assets/img/greet.bot/content.greetbot-screenshot-slack-blog.png">
-              <figcaption class="figure-caption text-center mt-3 text-style-primary text-monospaced">Screenshot of a blog post on <a href="https://slack.com/blog" target="_blank" class="text-monospaced text-link text-link-primary">slack.com/blog</a> listing GreetBot among fastest-growing Slack apps of 2018.</figcaption>
-          </figure>
+          {% capture slack_blog_caption %}Screenshot of a blog post on <a href="https://slack.com/blog" target="_blank" class="text-monospaced text-link text-link-primary">slack.com/blog</a> listing GreetBot among fastest-growing Slack apps of 2018.{% endcapture %}
+          {% include figure.html
+             src="/assets/img/greet.bot/content.greetbot-screenshot-slack-blog.png"
+             alt="Screenshot of a blog post on https://slack.com/blog listing GreetBot among fastest-growing Slack apps of 2018"
+             classes="rounded-3 image-mask-gradient"
+             caption=slack_blog_caption %}
         </div>
       </div>
     </div>
@@ -126,13 +127,13 @@ og_image: "https://piotrbakker.com/assets/img/greet.bot/content.light-greetbot-p
              margins="mb-5"
              images=greetbot_project.sketches
              caption="Early exploration sketches of various user flows and interactions." %}
-          <figure class="figure mb-5">
-            <picture>
-              <source srcset="/assets/img/greet.bot/content.dark-greetbot-project-wireframe-02.png" media="(prefers-color-scheme: dark)">
-              <img class="img-fluid rounded-3 image-mask-gradient" alt="Wireframe of GreetBot’s web message editor (desktop viewport)" src="/assets/img/greet.bot/content.light-greetbot-project-wireframe-02.png">
-            </picture>
-            <figcaption class="figure-caption text-center mt-3 text-style-primary text-monospaced">Wireframe of GreetBot’s web message editor (desktop viewport).</figcaption>
-          </figure>
+          {% include figure.html
+             src="/assets/img/greet.bot/content.light-greetbot-project-wireframe-02.png"
+             dark_src="/assets/img/greet.bot/content.dark-greetbot-project-wireframe-02.png"
+             alt="Wireframe of GreetBot’s web message editor (desktop viewport)"
+             classes="rounded-3 image-mask-gradient"
+             margins="mb-5"
+             caption="Wireframe of GreetBot’s web message editor (desktop viewport)." %}
           <div class="row justify-content-center">
             <div class="col">
               <figure class="figure mb-5">
@@ -204,12 +205,12 @@ og_image: "https://piotrbakker.com/assets/img/greet.bot/content.light-greetbot-p
             </div>
             <figcaption class="figure-caption text-center mt-3 text-style-primary text-monospaced">Screenshots of <a href="https://greet.bot/pricing" target="_blank" class="text-monospaced text-link text-link-primary">greet.bot/pricing</a> (desktop and mobile viewports).</figcaption>
           </figure>
-          <figure class="figure">
-            <picture>
-              <img class="img-fluid rounded-3 image-brightness-dimmed" alt="Screenshot of the HTML and Sass code for GreetBot’s Pricing Page" src="/assets/img/greet.bot/content.greetbot-screenshot-atom.png">
-            </picture>
-            <figcaption class="figure-caption text-center mt-3 text-style-primary text-monospaced">Screenshot of the HTML and Sass code for <a href="https://greet.bot/pricing" target="_blank" class="text-monospaced text-link text-link-primary">greet.bot/pricing</a>.</figcaption>
-          </figure>
+          {% capture pricing_code_caption %}Screenshot of the HTML and Sass code for <a href="https://greet.bot/pricing" target="_blank" class="text-monospaced text-link text-link-primary">greet.bot/pricing</a>.{% endcapture %}
+          {% include figure.html
+             src="/assets/img/greet.bot/content.greetbot-screenshot-atom.png"
+             alt="Screenshot of the HTML and Sass code for GreetBot’s Pricing Page"
+             classes="rounded-3 image-brightness-dimmed"
+             caption=pricing_code_caption %}
         </div>
       </div>
     </div>
@@ -354,13 +355,13 @@ og_image: "https://piotrbakker.com/assets/img/greet.bot/content.light-greetbot-p
     <div class="row justify-content-center mt-2 mt-lg-4">
       <div class="col">
         <div class="p-4 p-lg-5 content-bg-dotted">
-          <figure class="figure mb-5">
-            <picture>
-              <source srcset="/assets/img/greet.bot/content.dark-greetbot-project-wireframe-07.png" media="(prefers-color-scheme: dark)">
-              <img class="img-fluid rounded-3 image-mask-gradient" alt="Wireframe of the ‘Intro Mixer’ web editor (desktop viewport)" src="/assets/img/greet.bot/content.light-greetbot-project-wireframe-07.png">
-            </picture>
-            <figcaption class="figure-caption text-center mt-3 text-style-primary text-monospaced">Wireframe of the ‘Intro Mixer’ web editor (desktop viewport).</figcaption>
-          </figure>
+          {% include figure.html
+             src="/assets/img/greet.bot/content.light-greetbot-project-wireframe-07.png"
+             dark_src="/assets/img/greet.bot/content.dark-greetbot-project-wireframe-07.png"
+             alt="Wireframe of the ‘Intro Mixer’ web editor (desktop viewport)"
+             classes="rounded-3 image-mask-gradient"
+             margins="mb-5"
+             caption="Wireframe of the ‘Intro Mixer’ web editor (desktop viewport)." %}
           <figure class="figure">
             <div class="d-flex">
               <picture class="pe-1 pe-md-2 pe-xl-3">
