@@ -23,7 +23,7 @@ description: "A collection of product design work including web and mobile apps,
                    style="cursor: pointer;"
                    data-modal-trigger="imageModal"
                    data-content-index="{{ forloop.index0 }}">
-                <img class="position-absolute top-0 start-0 w-100 h-100 image-brightness-dimmed" alt="{{ image.alt }}" src="{{ image.src }}">
+                <img class="position-absolute top-0 start-0 w-100 h-100 image-brightness-dimmed" loading="lazy" alt="{{ image.alt }}" src="{{ image.src }}">
               </div>
             </div>
           {% endfor %}

@@ -38,7 +38,7 @@ layout: default
                 {% if project.cover.dark_src %}
                   <source srcset="{{ project.cover.dark_src }}" media="(prefers-color-scheme: dark)">
                 {% endif %}
-                <img class="img-fluid image-mask-gradient image-radius-top-left" alt="{{ project.cover.alt }}" src="{{ project.cover.src }}">
+                <img class="img-fluid image-mask-gradient image-radius-top-left"{% unless forloop.first %} loading="lazy"{% endunless %} alt="{{ project.cover.alt }}" src="{{ project.cover.src }}">
               </picture>
             </div>
             <div class="col-12 col-md-6 mt-4 mt-md-0 pe-4 px-lg-5">
@@ -72,7 +72,7 @@ layout: default
                   <div class="card-body">
                     <picture>
                       <source srcset="{{ app.icon_dark }}" media="(prefers-color-scheme: dark)">
-                      <img class="card-img-top border-1 rounded-4 mb-3 image-style-app-logo" alt="{{ app.name }} App Icon" src="{{ app.icon_light }}">
+                      <img class="card-img-top border-1 rounded-4 mb-3 image-style-app-logo" loading="lazy" alt="{{ app.name }} App Icon" src="{{ app.icon_light }}">
                     </picture>
                     <h3 class="card-title fw-bold text-style-primary text-sans-serif">{{ app.heading }}</h3>
                     <p class="card-text fs-5 text-style-secondary text-serif">{{ app.description }}</p>
@@ -131,22 +131,22 @@ layout: default
         <div class="col py-4 py-lg-5">
           <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 g-lg-5">
             <div class="col-6 col-md-4">
-              <img class="img-fluid rounded-4 image-brightness-dimmed" alt="Animated GIF showing a mobile navbar open and close animation" src="assets/img/content.motion-design-1.gif">
+              <img class="img-fluid rounded-4 image-brightness-dimmed" loading="lazy" alt="Animated GIF showing a mobile navbar open and close animation" src="assets/img/content.motion-design-1.gif">
             </div>
             <div class="col-6 col-md-4">
-              <img class="img-fluid rounded-4 image-brightness-dimmed" alt="Animated GIF showing a landing page animation" src="assets/img/content.motion-design-3.gif">
+              <img class="img-fluid rounded-4 image-brightness-dimmed" loading="lazy" alt="Animated GIF showing a landing page animation" src="assets/img/content.motion-design-3.gif">
             </div>
             <div class="col-6 col-md-4">
-              <img class="img-fluid rounded-4 image-brightness-dimmed" alt="Animated GIF showing a mobile overlay transition animation" src="assets/img/content.motion-design-5.gif">
+              <img class="img-fluid rounded-4 image-brightness-dimmed" loading="lazy" alt="Animated GIF showing a mobile overlay transition animation" src="assets/img/content.motion-design-5.gif">
             </div>
             <div class="col-6 col-md-4">
-              <img class="img-fluid rounded-4 image-brightness-dimmed" alt="Animated GIF showing a like button state change animation" src="assets/img/content.motion-design-4.gif">
+              <img class="img-fluid rounded-4 image-brightness-dimmed" loading="lazy" alt="Animated GIF showing a like button state change animation" src="assets/img/content.motion-design-4.gif">
             </div>
             <div class="col-6 col-md-4">
-              <img class="img-fluid rounded-4 image-brightness-dimmed" alt="Animated GIF showing different mobile devices" src="assets/img/content.motion-design-2.gif">
+              <img class="img-fluid rounded-4 image-brightness-dimmed" loading="lazy" alt="Animated GIF showing different mobile devices" src="assets/img/content.motion-design-2.gif">
             </div>
             <div class="col-6 col-md-4">
-              <img class="img-fluid rounded-4 image-brightness-dimmed" alt="Animated GIF showing a landing page in light and dark color schemes" src="assets/img/content.motion-design-6.gif">
+              <img class="img-fluid rounded-4 image-brightness-dimmed" loading="lazy" alt="Animated GIF showing a landing page in light and dark color schemes" src="assets/img/content.motion-design-6.gif">
             </div>
           </div>
         </div>
