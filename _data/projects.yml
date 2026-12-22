@@ -1,3 +1,49 @@
+- id: "cyclical"
+  heading: "Cyclical"
+  role: "Maker"
+  timeframe: "2026"
+  category: "Productivity"
+  has_case_study: false
+  link:
+    type: "website"
+    url: "https://crater.tools/cyclical"
+    label: "Website"
+    icon: "ph-globe"
+  tags: >-
+    iOS Development,
+    Swift,
+    SwiftUI
+
+- id: "mightynetworks"
+  heading: "Mighty Networks"
+  role: "Product Designer"
+  timeframe: "2026"
+  category: "B2B SaaS"
+  has_case_study: false
+  link:
+    type: "website"
+    url: "https://mightynetworks.com"
+    label: "Website"
+    icon: "ph-globe"
+  tags: >-
+    AI,
+    Product Design,
+    Design Systems
+
+- id: "fabioscalia"
+  heading: "Fabio Scalia Salons"
+  role: "Web Developer"
+  timeframe: "2026"
+  category: "Health & Beauty"
+  has_case_study: false
+  link:
+    type: "website"
+    url: "https://fabioscalia.com"
+    label: "Website"
+    icon: "ph-globe"
+  tags: >-
+    Web Performance Optimization
+
 - id: "calmetric"
   heading: "Calmetric"
   role: "Maker"
