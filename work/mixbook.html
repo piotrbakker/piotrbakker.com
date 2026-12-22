@@ -28,13 +28,12 @@ og_image: "https://piotrbakker.com/assets/img/mixbook.com/content.mixbook-projec
     <div class="row justify-content-center mt-2 mt-lg-4">
       <div class="col">
         <div class="p-4 p-lg-5 content-bg-dotted">
-          <figure class="figure">
-            <picture>
-              <source srcset="/assets/img/mixbook.com/content.dark-mixbook-screenshot-sketch-01.png" media="(prefers-color-scheme: dark)">
-              <img class="img-fluid rounded-1 image-brightness-dimmed" alt="Screenshot of the Sketch wireframe design file" src="/assets/img/mixbook.com/content.light-mixbook-screenshot-sketch-01.png">
-            </picture>
-            <figcaption class="figure-caption text-center mt-3 text-style-primary text-monospaced">Screenshot of the wireframe design file (Sketch).</figcaption>
-          </figure>
+          {% include figure.html
+             src="/assets/img/mixbook.com/content.light-mixbook-screenshot-sketch-01.png"
+             dark_src="/assets/img/mixbook.com/content.dark-mixbook-screenshot-sketch-01.png"
+             alt="Screenshot of the Sketch wireframe design file"
+             classes="rounded-1 image-brightness-dimmed"
+             caption="Screenshot of the wireframe design file (Sketch)." %}
         </div>
       </div>
     </div>
@@ -47,20 +46,19 @@ og_image: "https://piotrbakker.com/assets/img/mixbook.com/content.mixbook-projec
     <div class="row justify-content-center mt-2 mt-lg-4">
       <div class="col">
         <div class="p-4 p-lg-5 content-bg-dotted">
-          <figure class="figure mb-5">
-            <picture>
-              <source srcset="/assets/img/mixbook.com/content.dark-mixbook-screenshot-sketch-02.png" media="(prefers-color-scheme: dark)">
-              <img class="img-fluid rounded-1 image-brightness-dimmed" alt="Screenshot of the Sketch wireframe design file" src="/assets/img/mixbook.com/content.light-mixbook-screenshot-sketch-02.png">
-            </picture>
-            <figcaption class="figure-caption text-center mt-3 text-style-primary text-monospaced">Screenshot of the wireframe design file (Sketch).</figcaption>
-          </figure>
-          <figure class="figure">
-            <picture>
-              <source srcset="/assets/img/mixbook.com/content.dark-mixbook-screenshot-sketch-03.png" media="(prefers-color-scheme: dark)">
-              <img class="img-fluid rounded-1 image-brightness-dimmed" alt="Screenshot of the Sketch wireframe design file" src="/assets/img/mixbook.com/content.light-mixbook-screenshot-sketch-03.png">
-            </picture>
-            <figcaption class="figure-caption text-center mt-3 text-style-primary text-monospaced">Screenshot of the wireframe design file (Sketch).</figcaption>
-          </figure>
+          {% include figure.html
+             src="/assets/img/mixbook.com/content.light-mixbook-screenshot-sketch-02.png"
+             dark_src="/assets/img/mixbook.com/content.dark-mixbook-screenshot-sketch-02.png"
+             alt="Screenshot of the Sketch wireframe design file"
+             classes="rounded-1 image-brightness-dimmed"
+             margins="mb-5"
+             caption="Screenshot of the wireframe design file (Sketch)." %}
+          {% include figure.html
+             src="/assets/img/mixbook.com/content.light-mixbook-screenshot-sketch-03.png"
+             dark_src="/assets/img/mixbook.com/content.dark-mixbook-screenshot-sketch-03.png"
+             alt="Screenshot of the Sketch wireframe design file"
+             classes="rounded-1 image-brightness-dimmed"
+             caption="Screenshot of the wireframe design file (Sketch)." %}
         </div>
       </div>
     </div>
@@ -73,10 +71,10 @@ og_image: "https://piotrbakker.com/assets/img/mixbook.com/content.mixbook-projec
     <div class="row justify-content-center mt-2 mt-lg-4">
       <div class="col">
         <div class="p-4 p-lg-5 content-bg-dotted">
-          <figure class="figure">
-            <img class="img-fluid" alt="Mosaic of Mixbook photo book editor design system components" src="/assets/img/mixbook.com/content.mixbook-components-mosaic.png">
-            <figcaption class="figure-caption text-center mt-3 text-style-primary text-monospaced">Mosaic of Mixbook photo book editor design system components.</figcaption>
-          </figure>
+          {% include figure.html
+             src="/assets/img/mixbook.com/content.mixbook-components-mosaic.png"
+             alt="Mosaic of Mixbook photo book editor design system components"
+             caption="Mosaic of Mixbook photo book editor design system components." %}
         </div>
       </div>
     </div>
