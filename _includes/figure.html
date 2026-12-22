@@ -1,0 +1,21 @@
+{% comment %}
+Figure Include
+- src: image path
+- alt: image alt text
+- dark_src: dark mode image path (optional)
+- classes: additional image classes (optional, e.g. "rounded-3")
+- margins: bottom margin class (optional, e.g. "mb-5")
+- caption: figure caption (optional)
+{% endcomment %}
+
+<figure class="figure{% if include.margins %} {{ include.margins }}{% endif %}">
+  <picture>
+    {% if include.dark_src %}
+      <source srcset="{{ include.dark_src }}" media="(prefers-color-scheme: dark)">
+    {% endif %}
+    <img class="img-fluid{% if include.classes %} {{ include.classes }}{% endif %}" alt="{{ include.alt }}" src="{{ include.src }}">
+  </picture>
+  {% if include.caption %}
+    <figcaption class="figure-caption text-center mt-3 text-style-primary text-monospaced">{{ include.caption }}</figcaption>
+  {% endif %}
+</figure>
