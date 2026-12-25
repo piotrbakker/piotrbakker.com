@@ -24,14 +24,14 @@
 
 - id: "cyclical-screen-01"
   src: "/assets/img/crater.tools/content.light-app-slide-cyclical-02.png"
-  alt: "Slide displaying three Cyclical iOS app screenshots taken in light mode"
-  description: "Cyclical iOS app screenshots captured on iPhone Duo (Light Mode)."
+  alt: "Slide displaying a Cyclical iOS app screenshot taken on iPhone Duo in light mode"
+  description: "Cyclical iOS app screenshot captured on iPhone Duo (Light Mode)."
   background: "gradient-dawn"
 
 - id: "cyclical-screen-02"
   src: "/assets/img/crater.tools/content.dark-app-slide-cyclical-02.png"
-  alt: "Slide displaying three Cyclical iOS app screenshots taken in dark mode"
-  description: "Cyclical iOS app screenshots captured on iPhone Duo (Dark Mode)."
+  alt: "Slide displaying a Cyclical iOS app screenshot taken on iPhone Duo in dark mode"
+  description: "Cyclical iOS app screenshot captured on iPhone Duo (Dark Mode)."
   background: "gradient-dawn"
 
 - id: "cyclical-screen-05"
@@ -229,12 +229,12 @@
 - id: "mytos-screen-01"
   src: "/assets/img/mytos.bio/content.mytos-app-slide-01.png"
   alt: "Slide displaying four Mytos.bio web app mockups"
-  description: "Mockups of Mytos.bio web app for cell production automation created with Material Design 2."
+  description: "Mockups of the Mytos.bio web app for cell production automation, created using Material Design 2."
 
 - id: "mytos-screen-02"
   src: "/assets/img/mytos.bio/content.mytos-app-slide-02.png"
   alt: "Slide displaying four Mytos.bio web app mockups"
-  description: "Mockups of Mytos.bio web app for cell production automation created with Material Design 2."
+  description: "Mockups of the Mytos.bio web app for cell production automation, created using Material Design 2."
 
 - id: "misc-screen-01"
   src: "/assets/img/content.misc-app-slide-01.png"
@@ -269,12 +269,12 @@
 - id: "misc-screen-03"
   src: "/assets/img/content.misc-app-slide-03.png"
   alt: "Slide displaying three mockups of a maritime comfort tracking app"
-  description: "Mockups of a maritime comfort tracking app ‘Comfort Mate’ for the Maritime Research Institute Netherlands."
+  description: "Mockups of ‘Comfort Mate’, a maritime comfort tracking app for the Maritime Research Institute Netherlands."
 
 - id: "misc-screen-04"
   src: "/assets/img/content.misc-app-slide-04.png"
   alt: "Slide displaying four mockups of a maritime comfort tracking app"
-  description: "Mockups of a maritime comfort tracking app ‘Comfort Mate’ for the Maritime Research Institute Netherlands."
+  description: "Mockups of ‘Comfort Mate’, a maritime comfort tracking app for the Maritime Research Institute Netherlands."
 
 - id: "misc-screen-05"
   src: "/assets/img/content.misc-app-slide-05.png"
