@@ -1,3 +1,15 @@
+- id: "crater-tools-screen-01"
+  src: "/assets/img/crater.tools/content.light-app-icons-crater-tools-1920@2x.png"
+  alt: "Slide displaying four Crater Tools app icon designs in black on a white background"
+  description: "App icon designs for the Crater Tools suite of apps (Light Mode)."
+  background: "gradient-dawn"
+
+- id: "crater-tools-screen-02"
+  src: "/assets/img/crater.tools/content.dark-app-icons-crater-tools-1920@2x.png"
+  alt: "Slide displaying four Crater Tools app icon designs in white on a black background"
+  description: "App icon designs for the Crater Tools suite of apps (Dark Mode)."
+  background: "gradient-dawn"
+
 - id: "cyclical-screen-03"
   src: "/assets/img/crater.tools/content.light-app-slide-cyclical-01.png"
   alt: "Slide displaying three Cyclical iOS app screenshots taken in light mode"
@@ -20,6 +32,18 @@
   src: "/assets/img/crater.tools/content.dark-app-slide-cyclical-02.png"
   alt: "Slide displaying three Cyclical iOS app screenshots taken in dark mode"
   description: "Cyclical iOS app screenshots captured on iPhone Duo (Dark Mode)."
+  background: "gradient-dawn"
+
+- id: "cyclical-screen-05"
+  src: "/assets/img/crater.tools/content.light-cyclical-app-slide-ipad-w1920h1080@2x.png"
+  alt: "Slide displaying a Cyclical iPadOS app screenshot taken in light mode"
+  description: "Cyclical iPadOS app screenshot (Light Mode)."
+  background: "gradient-dawn"
+
+- id: "cyclical-screen-06"
+  src: "/assets/img/crater.tools/content.dark-cyclical-app-slide-ipad-w1920h1080@2x.png"
+  alt: "Slide displaying a Cyclical iPadOS app screenshot taken in dark mode"
+  description: "Cyclical iPadOS app screenshot (Dark Mode)."
   background: "gradient-dawn"
 
 - id: "calmetric-screen-01"
