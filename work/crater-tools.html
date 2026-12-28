@@ -1,0 +1,63 @@
+---
+layout: default
+title: "Piotr Bakker &middot; Work &middot; Crater Tools"
+description: "Crater Tools Case Study: How learning SwiftUI turned into building a software factory for a suite of iOS apps."
+keywords: "iOS Development, SwiftUI, Design Systems, AI Workflows"
+date: 2026-12-27
+og_type: article
+---
+
+<main>
+  <div class="container p-4">
+    <div class="row justify-content-center">
+      <div class="col-12 col-lg-10 col-xl-8 pe-lg-5">
+        {% include breadcrumbs.html %}
+        <h1 class="display-3 fw-bold text-style-primary text-sans-serif">Crater Tools</h1>
+        <p class="mb-1 fs-5 text-style-primary text-serif">Maker &middot; 2024–2026</p>
+        <p class="fs-5 text-style-secondary text-serif">iOS Development, SwiftUI, Design Systems, AI Workflows</p>
+        <p class="fs-4 text-style-primary text-serif">Crater Tools is a suite of four utility apps for Apple platforms: Codifier, Conversions, Calmetric, and Cyclical. I started the project to learn Swift and become a better iOS designer. As AI coding tools improved, it also became a test bed for AI-driven design and development workflows, and led me to build a “software factory,” a system of shared context and components that allows one person to design, build, and maintain a whole family of apps.</p>
+        <h2 class="mt-4 fw-bold text-style-primary text-sans-serif">Background</h2>
+        <p class="fs-5 text-style-primary text-serif">To be an effective designer, you need to know the platforms you design for inside and out. So in 2024 I set out to learn SwiftUI, starting with Apple’s Swift Playgrounds app and SwiftUI tutorials, and using ChatGPT as a tutor. Along the way I also built a small demo app where I collected working examples of stock SwiftUI components, to test and document different UI variants and patterns.</p>
+        <p class="fs-5 text-style-primary text-serif">As my skills improved, I became eager to build an app I could publish on the App Store. With Apple’s frameworks becoming increasingly sophisticated, and AI there to help me when I got stuck, building a fully functioning app of my own suddenly seemed within reach.</p>
+        <h2 class="mt-4 fw-bold text-style-primary text-sans-serif">Functional by Design</h2>
+        <p class="fs-5 text-style-primary text-serif">I decided to start small, with a simple utility app I could complete on my own while I was still learning. I felt many utility apps on the App Store were poorly designed and inconsistent with Apple’s <a href="https://developer.apple.com/design/human-interface-guidelines" class="text-link text-link-primary" target="_blank">Human Interface Guidelines</a>, or fell behind the latest iOS updates and ended up feeling disconnected from the platform. I thought there was a real opportunity to fill that gap.</p>
+        <p class="fs-5 text-style-primary text-serif">I approached the project through a “quality basics” lens. I looked to brands like MUJI, Uniqlo, and IKEA, which demonstrate that a product doesn’t have to be fancy to be a great choice. It can just be thoughtfully made. From there I developed the mantra “Functional by Design,” which made the product’s core function and the problem it solves the driving force behind every design decision.</p>
+        <h2 class="mt-4 fw-bold text-style-primary text-sans-serif">A Family of Apps</h2>
+        <p class="fs-5 text-style-primary text-serif">I started with a single app, but I soon realized that the same approach could work for many others, so I decided to build a whole suite. I wanted the apps to feel like a family, sharing the same underlying structure and design patterns, naming conventions, and branding. To do that, I used stock SwiftUI components wherever possible, which also made the user interface instantly familiar and easier to keep up to date with Apple’s latest designs.</p>
+        <p class="fs-5 text-style-primary text-serif">Keeping things simple turned out to be anything but easy, though. Each of the initial three apps came with a distinct design challenge:</p>
+        <ul class="mb-3 fs-5 text-style-primary text-serif">
+          <li>Conversions had to fit over 100 units of measurement into a single form</li>
+          <li>Codifier needed a single input for editing, previewing, and validating text</li>
+          <li>Calmetric had to make rows of calendar data easy to understand at a glance</li>
+        </ul>
+        <p class="fs-5 text-style-primary text-serif">Solving these challenges was an iterative process with plenty of trial and error. I skipped Figma entirely and designed directly in Xcode, which made for faster iterations and allowed me to test each prototype on my phone right away. My north star in each case was an interface that felt native, as if it had always been a part of iOS.</p>
+        <h2 class="mt-4 fw-bold text-style-primary text-sans-serif">From Swift Tutor to Collaborator</h2>
+        <p class="fs-5 text-style-primary text-serif">My use of AI evolved over the course of the project. Initially, I only used ChatGPT as my personal Swift tutor. Over time I started copying over some of the code it generated, checking every line to make sure it worked as intended. In 2025 I switched to Claude Code, using the Opus family of models to write the actual production code, while I directed it and verified the results.</p>
+        <p class="fs-5 text-style-primary text-serif">By mid-2026 AI models had become so good at coding that reading every line was no longer the best use of my time. Instead, I shifted my focus to giving AI the right context: providing complete instructions, setting up a scalable design system, and documenting product decisions as we made progress.</p>
+        <h2 class="mt-4 fw-bold text-style-primary text-sans-serif">Building a Software Factory</h2>
+        <p class="fs-5 text-style-primary text-serif">I began by organizing the code that Codifier, Conversions, and Calmetric had in common into a <code class="code-normal text-monospaced">Core/</code> folder, with a separate copy in each app. The plan was to gradually consolidate these copies into a single Swift package called CraterDesign. It has since grown into two products: CraterCore, the design foundations and shared UI building blocks, and CraterUI, the finished components built on them.</p>
+        <p class="fs-5 text-style-primary text-serif">Shared code solved only half of the problem, though. Each new Claude Code session started with no memory of the previous one, so I began saving project plans as Markdown files that the next session could pick up. Over time these files evolved into Playbook, where I plan each version and record the decisions behind it. Its companion, Logbook, is where I keep the version history of every app. Together they give AI the context it needs, and help me stay on top of several projects at once.</p>
+        <p class="fs-5 text-style-primary text-serif">AI still makes mistakes, so I designed this system with guardrails set out in CLAUDE.md that keep me involved at every stage of the product development process. I plan and scope each project before any work begins, approve the direction of every proposed step, and use a combination of automated tests, code reviews, and hands-on testing before finalizing any changes.</p>
+        <p class="fs-5 text-style-primary text-serif">Overall, the system I developed consists of four parts:</p>
+        <ul class="mb-3 fs-5 text-style-primary text-serif">
+            <li>CLAUDE.md instructions and custom skills, which tell AI agents how to work and help me check the code for issues</li>
+            <li>CraterDesign, a Swift package with design tokens, components, and patterns shared by all of the apps</li>
+            <li>Playbook, which describes what each product is for, what each version sets out to achieve, and why decisions were made</li>
+            <li>Logbook, which keeps track of what changed in every version of every app and prevents them from drifting apart</li>
+        </ul>
+        <p class="fs-5 text-style-primary text-serif">This became my software factory: a shared system for designing, building, and maintaining apps. New projects start from a solid foundation, and existing products keep improving as the system evolves.</p>
+        <h2 class="mt-4 fw-bold text-style-primary text-sans-serif">Putting the System to the Test</h2>
+        <p class="fs-5 text-style-primary text-serif">Cyclical, an app for keeping track of renewal dates, was the first app I started with Playbook and Logbook already in place. It was an opportunity to apply everything I had learned up to that point. It borrowed proven design patterns from its sister apps and was also the first to adopt CraterDesign.</p>
+        <p class="fs-5 text-style-primary text-serif">Having this foundation allowed me to take on a more ambitious product, with notifications, iCloud sync, and iPadOS support, while also freeing up more of my time to work on the design details.</p>
+        <p class="fs-5 text-style-primary text-serif">Cyclical’s main design challenge was to offer a unified user interface that would work seamlessly across iPhone, iPhone Duo, and iPad. To get there, I worked in small steps. Cyclical went through 15 internal versions before reaching 1.0, each with its own project brief and a single goal: first saving, then editing, a countdown, dynamic layout, search and sorting, and finally reminders. For the more complex parts, such as notifications or iCloud sync, I built a proof of concept first. Working this way let me try out each change, and rethink it if needed, before moving on.</p>
+        <p class="fs-5 text-style-primary text-serif">Sometimes this meant questioning a decision I had made much earlier. While testing iCloud sync, for example, I noticed that turning it off and on again let me go over the limit on saved renewals. Claude suggested accepting this as a rare edge case, but I realized it could be repeated endlessly. Rather than patch the problem, I took a step back and wondered whether the app needed a limit at all. It didn’t, and removing it made both the app and the code simpler.</p>
+        <p class="fs-5 text-style-primary text-serif">Throughout the process I also paid close attention to Apple’s own apps to see how they had solved similar problems. Freeform helped me decide how to show the iCloud sync status, Passwords how to lay out the detail view, Maps how to style the category badges, and Calendar how to handle repeating renewals.</p>
+        <p class="fs-5 text-style-primary text-serif">The other apps benefited from this work too. Once Cyclical was complete, I brought several of its improvements to them as well, most notably the iPhone Duo layout optimizations.</p>
+        <h2 class="mt-4 fw-bold text-style-primary text-sans-serif">Small Apps, Big Lessons</h2>
+        <p class="fs-5 text-style-primary text-serif">The project showed me that even the simplest apps require a great deal of thought and attention to detail. AI has made writing code much faster, but someone still needs to decide what to build, how it should behave, and when it’s good enough to ship. If anything, these decisions matter even more now.</p>
+        <p class="fs-5 text-style-primary text-serif">It also changed the way I think about maintaining software. Today I can plan and implement improvements to several apps at the same time. Where AI will go from here is still unknown, but I believe there will come a time when one person will easily be able to manage dozens of apps on their own.</p>
+        <p class="fs-5 text-style-primary text-serif">Finally, the project brought me closer to the platform that inspired it. As an active Apple developer, I was invited to attend WWDC26 in person at Apple Park in Cupertino, a once-in-a-lifetime experience I’ll never forget.</p>
+      </div>
+    </div>
+  </div>
+</main>
