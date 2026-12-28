@@ -65,6 +65,14 @@
   }
 }
 
+.container-bg-gradient-moonlight {
+  background: $gradient-moonlight;
+
+  @media (prefers-color-scheme: dark) {
+    background: $gradient-midnight;
+  }
+}
+
 .container-bg-gradient-midnight {
   background: $gradient-midnight;
 }
