@@ -13,7 +13,7 @@
   cover:
     src: "/assets/img/crater.tools/content.light-crater-tools-project-cover.png"
     dark_src: "/assets/img/crater.tools/content.dark-crater-tools-project-cover.png"
-    alt: "Cropped screenshot of Cyclical's renewal list and detail view"
+    alt: "Cropped screenshot of Cyclical’s renewal list and detail view"
   conversions_iterations:
     - src: "/assets/img/crater.tools/content.light-crater-tools-screenshot-conversions-01.png"
       dark_src: "/assets/img/crater.tools/content.dark-crater-tools-screenshot-conversions-01.png"
