@@ -8,6 +8,8 @@ og_type: article
 og_image: "https://piotrbakker.com/assets/img/crater.tools/content.light-crater-tools-project-cover.png"
 ---
 
+{% assign crater_tools_project = site.data.projects | where: "id", "crater-tools" | first %}
+
 <main>
   <div class="container p-4">
     <div class="row justify-content-center">
@@ -49,6 +51,21 @@ og_image: "https://piotrbakker.com/assets/img/crater.tools/content.light-crater-
           <li>Calmetric had to make rows of calendar data easy to understand at a glance</li>
         </ul>
         <p class="fs-5 text-style-primary text-serif">Solving these challenges was an iterative process with plenty of trial and error. I skipped Figma entirely and designed directly in Xcode, which made for faster iterations and allowed me to test each prototype on my phone right away. My north star in each case was an interface that felt native, as if it had always been a part of iOS.</p>
+      </div>
+    </div>
+    <div class="row justify-content-center mt-2 mt-lg-4">
+      <div class="col">
+        <div class="p-4 p-lg-5 content-bg-dotted">
+          {% include image-grid.html
+             columns="col-6 col-lg-3"
+             images=crater_tools_project.conversions_iterations
+             classes="rounded-2 border-radius-lg-3 border-radius-xl-4"
+             caption="Iterations of the conversion form and the list of units in Conversions." %}
+        </div>
+      </div>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-12 col-lg-10 col-xl-8 pe-lg-5">
         <h2 class="mt-4 fw-bold text-style-primary text-sans-serif">From Swift Tutor to Collaborator</h2>
         <p class="fs-5 text-style-primary text-serif">My use of AI evolved over the course of the project. Initially, I only used ChatGPT as my personal Swift tutor. Over time I started copying over some of the code it generated, checking every line to make sure it worked as intended. In 2025 I switched to Claude Code, using the Opus family of models to write the actual production code, while I directed it and verified the results.</p>
         <p class="fs-5 text-style-primary text-serif">By mid-2026 AI models had become so good at coding that reading every line was no longer the best use of my time. Instead, I shifted my focus to giving AI the right context: providing complete instructions, setting up a scalable design system, and documenting product decisions as we made progress.</p>
@@ -104,12 +121,11 @@ og_image: "https://piotrbakker.com/assets/img/crater.tools/content.light-crater-
     <div class="row justify-content-center mt-2 mt-lg-4">
       <div class="col">
         <div class="p-4 p-lg-5 content-bg-dotted">
-          {% include figure.html
-             src="/assets/img/crater.tools/content.light-app-slide-cyclical-05.png"
-             dark_src="/assets/img/crater.tools/content.dark-app-slide-cyclical-05.png"
-             alt="Three versions of Cyclical on iPhone, showing the list of renewals evolve from plain rows to sections with category badges"
-             classes="rounded-3"
-             caption="Iterations of Cyclical’s list of renewals, from version 0.4 to 1.0." %}
+          {% include image-grid.html
+             columns="col-6 col-lg-3"
+             images=crater_tools_project.cyclical_iterations
+             classes="rounded-2 border-radius-lg-3 border-radius-xl-4"
+             caption="Iterations of Cyclical’s list and detail views, from version 0.2 to 1.0." %}
         </div>
       </div>
     </div>
