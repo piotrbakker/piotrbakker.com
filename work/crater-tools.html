@@ -39,8 +39,9 @@ og_type: article
         <p class="fs-5 text-style-primary text-serif">I decided to start small, with a simple utility app I could complete on my own while I was still learning. I felt many utility apps on the App Store were poorly designed and inconsistent with Apple’s <a href="https://developer.apple.com/design/human-interface-guidelines" class="text-link text-link-primary" target="_blank">Human Interface Guidelines</a>, or fell behind the latest iOS updates and ended up feeling disconnected from the platform. I thought there was a real opportunity to fill that gap.</p>
         <p class="fs-5 text-style-primary text-serif">I approached the project through a “quality basics” lens. I looked to brands like MUJI, Uniqlo, and IKEA, which demonstrate that a product doesn’t have to be fancy to be a great choice. It can just be thoughtfully made. From there I developed the mantra “Functional by Design,” which made the product’s core function and the problem it solves the driving force behind every design decision.</p>
         <h2 class="mt-4 fw-bold text-style-primary text-sans-serif">A Family of Apps</h2>
-        <p class="fs-5 text-style-primary text-serif">I started with a single app, but I soon realized that the same approach could work for many others, so I decided to build a whole suite. I wanted the apps to feel like a family, sharing the same underlying structure and design patterns, naming conventions, and branding. To do that, I used stock SwiftUI components wherever possible, which also made the user interface instantly familiar and easier to keep up to date with Apple’s latest designs.</p>
-        <p class="fs-5 text-style-primary text-serif">Keeping things simple turned out to be anything but easy, though. Each of the initial three apps came with a distinct design challenge:</p>
+        <p class="fs-5 text-style-primary text-serif">I started with a single app, but I envisioned a whole suite of simple yet meticulously crafted utility apps. I wanted them to feel like a family, sharing the same underlying structure, design patterns, naming conventions, and branding. To achieve this, I set out to use stock SwiftUI components wherever possible. This would make the user interface instantly familiar, and easier to keep up to date with Apple’s latest designs.</p>
+        <p class="fs-5 text-style-primary text-serif">I looked for everyday problems I had run into myself, small enough for one person to solve, but with room left for a better design. Conversions, the first app I started, converts units of measurement. Codifier spells out names and codes using spelling alphabets, such as NATO’s. Calmetric shows how much of the year has passed, and how much is left.</p>
+        <p class="fs-5 text-style-primary text-serif">Keeping things simple turned out to be anything but easy, though. Each app came with a distinct design challenge:</p>
         <ul class="mb-3 fs-5 text-style-primary text-serif">
           <li>Conversions had to fit over 100 units of measurement into a single form</li>
           <li>Codifier needed a single input for editing, previewing, and validating text</li>
@@ -51,7 +52,7 @@ og_type: article
         <p class="fs-5 text-style-primary text-serif">My use of AI evolved over the course of the project. Initially, I only used ChatGPT as my personal Swift tutor. Over time I started copying over some of the code it generated, checking every line to make sure it worked as intended. In 2025 I switched to Claude Code, using the Opus family of models to write the actual production code, while I directed it and verified the results.</p>
         <p class="fs-5 text-style-primary text-serif">By mid-2026 AI models had become so good at coding that reading every line was no longer the best use of my time. Instead, I shifted my focus to giving AI the right context: providing complete instructions, setting up a scalable design system, and documenting product decisions as we made progress.</p>
         <h2 class="mt-4 fw-bold text-style-primary text-sans-serif">Building a Software Factory</h2>
-        <p class="fs-5 text-style-primary text-serif">I began by organizing the code that Codifier, Conversions, and Calmetric had in common into a <code class="code-normal text-monospaced">Core/</code> folder, with a separate copy in each app. The plan was to gradually consolidate these copies into a single Swift package called CraterDesign. It has since grown into two products: CraterCore, the design foundations and shared UI building blocks, and CraterUI, the finished components built on them.</p>
+        <p class="fs-5 text-style-primary text-serif">My goal was to find the most efficient way to build all of the apps at the same time, so I looked for ways to consolidate my workflows into a single shared system. I started with the code, organizing what Codifier, Conversions, and Calmetric had in common into a <code>Core/</code> folder, with a separate copy in each app. The plan was to gradually merge these copies into a single Swift package called CraterDesign. It has since grown into two products: CraterCore, the design foundations and shared UI building blocks, and CraterUI, the finished components built on them.</p>
       </div>
     </div>
     <div class="row justify-content-center mt-2 mt-lg-4">
@@ -68,7 +69,7 @@ og_type: article
     </div>
     <div class="row justify-content-center">
       <div class="col-12 col-lg-10 col-xl-8 pe-lg-5">
-        <p class="fs-5 text-style-primary text-serif">Shared code solved only half of the problem, though. Each new Claude Code session started with no memory of the previous one, so I began saving project plans as Markdown files that the next session could pick up. Over time these files evolved into Playbook, where I plan each version and record the decisions behind it. Its companion, Logbook, is where I keep the version history of every app. Together they give AI the context it needs, and help me stay on top of several projects at once.</p>
+        <p class="fs-5 text-style-primary text-serif">Shared code solved only part of the problem, though. Each new Claude Code session started with no memory of the previous one, so I began saving project plans as Markdown files that the next session could pick up. Over time these files evolved into Playbook, where I plan each version and record the decisions behind it. Its companion, Logbook, is where I keep the version history of every app. Together they give AI the context it needs, and help me stay on top of several projects at once.</p>
       </div>
     </div>
     <div class="row justify-content-center mt-2 mt-lg-4">
@@ -85,10 +86,10 @@ og_type: article
     </div>
     <div class="row justify-content-center">
       <div class="col-12 col-lg-10 col-xl-8 pe-lg-5">
-        <p class="fs-5 text-style-primary text-serif">AI still makes mistakes, so I designed this system with guardrails set out in CLAUDE.md that keep me involved at every stage of the product development process. I plan and scope each project before any work begins, approve the direction of every proposed step, and use a combination of automated tests, code reviews, and hands-on testing before finalizing any changes.</p>
+        <p class="fs-5 text-style-primary text-serif">AI still makes mistakes, so I designed this system with guardrails set out in <code>CLAUDE.md</code> that keep me involved at every stage of the product development process. I plan and scope each project before any work begins, approve the direction of every proposed step, and use a combination of automated tests, code reviews, and hands-on testing before finalizing any changes.</p>
         <p class="fs-5 text-style-primary text-serif">Overall, the system I developed consists of four parts:</p>
         <ul class="mb-3 fs-5 text-style-primary text-serif">
-            <li>CLAUDE.md instructions and custom skills, which tell AI agents how to work and help me check the code for issues</li>
+            <li><code>CLAUDE.md</code> instructions and custom skills, which tell AI agents how to work and help me check the code for issues</li>
             <li>CraterDesign, a Swift package with design tokens, components, and patterns shared by all of the apps</li>
             <li>Playbook, which describes what each product is for, what each version sets out to achieve, and why decisions were made</li>
             <li>Logbook, which keeps track of what changed in every version of every app and prevents them from drifting apart</li>
