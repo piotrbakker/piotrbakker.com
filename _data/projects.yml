@@ -15,22 +15,6 @@
     dark_src: "/assets/img/crater.tools/content.dark-crater-tools-project-cover.png"
     alt: "Cropped screenshot of Cyclical's renewal list and detail view"
 
-- id: "cyclical"
-  heading: "Cyclical"
-  role: "Maker"
-  timeframe: "2026"
-  category: "Productivity"
-  has_case_study: false
-  link:
-    type: "website"
-    url: "https://crater.tools/cyclical"
-    label: "Website"
-    icon: "ph-globe"
-  tags: >-
-    iOS Development,
-    Swift,
-    SwiftUI
-
 - id: "mightynetworks"
   heading: "Mighty Networks"
   role: "Product Designer"
@@ -60,63 +44,6 @@
     icon: "ph-globe"
   tags: >-
     Web Performance Optimization
-
-- id: "calmetric"
-  heading: "Calmetric"
-  role: "Maker"
-  timeframe: "2025"
-  category: "Productivity"
-  has_case_study: false
-  link:
-    type: "app_store"
-    url: "https://apps.apple.com/app/id6744656593"
-    label: "App Store"
-    icon: "ph-app-store-logo"
-  description: "Calendar year metrics."
-  tags: >-
-    iOS Development,
-    Swift,
-    SwiftUI
-  icon_light: "/assets/img/crater.tools/content.light-app-logo-calmetric-1024@1x.png"
-  icon_dark: "/assets/img/crater.tools/content.dark-app-logo-calmetric-1024@1x.png"
-
-- id: "conversions"
-  heading: "Conversions"
-  role: "Maker"
-  timeframe: "2024–2025"
-  category: "Productivity"
-  has_case_study: false
-  link:
-    type: "app_store"
-    url: "https://apps.apple.com/app/id6741049598"
-    label: "App Store"
-    icon: "ph-app-store-logo"
-  description: "Simple unit conversions."
-  tags: >-
-    iOS Development,
-    Swift,
-    SwiftUI
-  icon_light: "/assets/img/crater.tools/content.light-app-logo-conversions-1024@1x.png"
-  icon_dark: "/assets/img/crater.tools/content.dark-app-logo-conversions-1024@1x.png"
-
-- id: "codifier"
-  heading: "Codifier"
-  role: "Maker"
-  timeframe: "2024–2025"
-  category: "Productivity"
-  has_case_study: false
-  link:
-    type: "app_store"
-    url: "https://apps.apple.com/app/id6737922796"
-    label: "App Store"
-    icon: "ph-app-store-logo"
-  description: "Spelling alphabet transcriptions."
-  tags: >-
-    iOS Development,
-    Swift,
-    SwiftUI
-  icon_light: "/assets/img/crater.tools/content.light-app-logo-codifier-1024@1x.png"
-  icon_dark: "/assets/img/crater.tools/content.dark-app-logo-codifier-1024@1x.png"
 
 - id: "greetbot"
   heading: "Greet.Bot"
