@@ -97,10 +97,25 @@ og_image: "https://piotrbakker.com/assets/img/crater.tools/content.light-crater-
         </ul>
         <p class="fs-5 text-style-primary text-serif">This became my software factory: a shared system for designing, building, and maintaining apps. New projects start from a solid foundation, and existing products keep improving as the system evolves.</p>
         <h2 class="mt-4 fw-bold text-style-primary text-sans-serif">Putting the System to the Test</h2>
-        <p class="fs-5 text-style-primary text-serif">Cyclical, an app for keeping track of renewal dates, was the first app I started with Playbook and Logbook already in place. It was an opportunity to apply everything I had learned up to that point. It borrowed proven design patterns from its sister apps and was also the first to adopt CraterDesign.</p>
-        <p class="fs-5 text-style-primary text-serif">Having this foundation allowed me to take on a more ambitious product, with notifications, iCloud sync, and iPadOS support, while also freeing up more of my time to work on the design details.</p>
+        <p class="fs-5 text-style-primary text-serif">Cyclical, an app for keeping track of renewal dates, was the first app I started with Playbook and Logbook already in place, and the first to adopt CraterDesign. It also borrowed proven design patterns from its sister apps. Having this foundation allowed me to take on a more ambitious product, with notifications, iCloud sync, and iPadOS support, while also freeing up more of my time to work on the design details.</p>
         <p class="fs-5 text-style-primary text-serif">Cyclical’s main design challenge was to offer a unified user interface that would work seamlessly across iPhone, iPhone Duo, and iPad. To get there, I worked in small steps. Cyclical went through 15 internal versions before reaching 1.0, each with its own project brief and a single goal: first saving, then editing, a countdown, dynamic layout, search and sorting, and finally reminders. For the more complex parts, such as notifications or iCloud sync, I built a proof of concept first. Working this way let me try out each change, and rethink it if needed, before moving on.</p>
-        <p class="fs-5 text-style-primary text-serif">Sometimes this meant questioning a decision I had made much earlier. While testing iCloud sync, for example, I noticed that turning it off and on again let me go over the limit on saved renewals. Claude suggested accepting this as a rare edge case, but I realized it could be repeated endlessly. Rather than patch the problem, I took a step back and wondered whether the app needed a limit at all. It didn’t, and removing it made both the app and the code simpler.</p>
+      </div>
+    </div>
+    <div class="row justify-content-center mt-2 mt-lg-4">
+      <div class="col">
+        <div class="p-4 p-lg-5 content-bg-dotted">
+          {% include figure.html
+             src="/assets/img/crater.tools/content.light-app-slide-cyclical-05.png"
+             dark_src="/assets/img/crater.tools/content.dark-app-slide-cyclical-05.png"
+             alt="Three versions of Cyclical on iPhone, showing the list of renewals evolve from plain rows to sections with category badges"
+             classes="rounded-3"
+             caption="Iterations of Cyclical’s list of renewals, from version 0.4 to 1.0." %}
+        </div>
+      </div>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-12 col-lg-10 col-xl-8 pe-lg-5">
+        <p class="fs-5 text-style-primary text-serif">Sometimes this meant questioning a decision I had made earlier. While testing iCloud sync, for example, I noticed that turning it off and on again let me go over the limit on saved renewals. Claude suggested accepting this as a rare edge case, but I realized it could be repeated endlessly. Rather than patch the problem, I took a step back and wondered whether the app needed a limit at all. It didn’t, and removing it made both the app and the code simpler.</p>
         <p class="fs-5 text-style-primary text-serif">Throughout the process I also paid close attention to Apple’s own apps to see how they had solved similar problems. Freeform helped me decide how to show the iCloud sync status, Passwords how to lay out the detail view, Maps how to style the category badges, and Calendar how to handle repeating renewals.</p>
         <p class="fs-5 text-style-primary text-serif">The other apps benefited from this work too. Once Cyclical was complete, I brought several of its improvements to them as well, most notably the iPhone Duo layout optimizations.</p>
       </div>
@@ -109,15 +124,15 @@ og_image: "https://piotrbakker.com/assets/img/crater.tools/content.light-crater-
       <div class="col">
         <div class="p-4 p-lg-5 content-bg-dotted">
           {% include figure.html
-             src="/assets/img/crater.tools/content.light-cyclical-app-slide-iOS-w1920h1080@2x.png"
-             dark_src="/assets/img/crater.tools/content.dark-cyclical-app-slide-iOS-w1920h1080@2x.png"
+             src="/assets/img/crater.tools/content.light-app-slide-cyclical-03.png"
+             dark_src="/assets/img/crater.tools/content.dark-app-slide-cyclical-03.png"
              alt="Cyclical on iPhone, showing the list of renewals, and on iPhone Duo, showing the list next to the details of a driver’s license"
              classes="rounded-3"
              margins="mb-5"
              caption="Cyclical 1.0 on iPhone 18 Pro and iPhone Duo." %}
           {% include figure.html
-             src="/assets/img/crater.tools/content.light-cyclical-app-slide-iPadOS-w1920h1080@2x.png"
-             dark_src="/assets/img/crater.tools/content.dark-cyclical-app-slide-iPadOS-w1920h1080@2x.png"
+             src="/assets/img/crater.tools/content.light-app-slide-cyclical-04.png"
+             dark_src="/assets/img/crater.tools/content.dark-app-slide-cyclical-04.png"
              alt="Cyclical on iPad, showing the list of renewals in a sidebar next to the details of a driver’s license"
              classes="rounded-3"
              caption="Cyclical 1.0 on iPad Pro." %}

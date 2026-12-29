@@ -35,13 +35,13 @@
   background: "gradient-dawn"
 
 - id: "cyclical-screen-05"
-  src: "/assets/img/crater.tools/content.light-cyclical-app-slide-iPadOS-w1920h1080@2x.png"
+  src: "/assets/img/crater.tools/content.light-app-slide-cyclical-04.png"
   alt: "Slide displaying a Cyclical iPadOS app screenshot taken in light mode"
   description: "Cyclical iPadOS app screenshot (Light Mode)."
   background: "gradient-dawn"
 
 - id: "cyclical-screen-06"
-  src: "/assets/img/crater.tools/content.dark-cyclical-app-slide-iPadOS-w1920h1080@2x.png"
+  src: "/assets/img/crater.tools/content.dark-app-slide-cyclical-04.png"
   alt: "Slide displaying a Cyclical iPadOS app screenshot taken in dark mode"
   description: "Cyclical iPadOS app screenshot (Dark Mode)."
   background: "gradient-dawn"
