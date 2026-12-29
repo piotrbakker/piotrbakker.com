@@ -64,6 +64,15 @@
     - src: "/assets/img/crater.tools/content.light-crater-tools-screenshot-cyclical-08.png"
       dark_src: "/assets/img/crater.tools/content.dark-crater-tools-screenshot-cyclical-08.png"
       alt: "Cyclical 1.0 detail view of a driver’s license with a summary, progress bar, and expiration reminder"
+  wwdc_photos:
+    - src: "/assets/img/crater.tools/content.crater-tools-photo-01.jpeg"
+      alt: "Selfie overlooking the lawn at Apple Park, with outdoor tables and a rainbow arch in the background"
+    - src: "/assets/img/crater.tools/content.crater-tools-photo-02.jpeg"
+      alt: "Audience taking their seats in a theater, with a glowing Apple logo on the screen"
+    - src: "/assets/img/crater.tools/content.crater-tools-photo-03.jpeg"
+      alt: "Presenter on stage next to the Xcode 27 icon"
+    - src: "/assets/img/crater.tools/content.crater-tools-photo-04.jpeg"
+      alt: "Developers sitting in rows of wooden chairs in front of a large screen"
 
 - id: "mightynetworks"
   heading: "Mighty Networks"
