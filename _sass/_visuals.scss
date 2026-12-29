@@ -126,21 +126,6 @@
   }
 }
 
-.image-style-app-logo {
-  max-width: 100%;
-
-  @media (max-width: $breakpoint-xl) {
-    width: 5rem;
-    height: 5rem;
-    border-style: solid;
-    border-color: $color-border-subtle-light;
-
-    @media (prefers-color-scheme: dark) {
-      border-color: $color-border-subtle-dark;
-    }
-  }
-}
-
 .image-fit-square-cover {
   padding-bottom: 100%;
 
