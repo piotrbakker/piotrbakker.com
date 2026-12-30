@@ -39,6 +39,7 @@ $spacing-6xl: 5rem;     // 80px
 
 // Opacity Scale
 $opacity-full: 1;
+$opacity-strong: 0.80;
 $opacity-hover: 0.64;
 $opacity-disabled: 0.48;
 $opacity-subtle: 0.32;
@@ -84,6 +85,12 @@ $color-text-link-dark: desaturate($color-blue-500, 40%);
 
 $color-code-bg-light: $color-gray-200;
 $color-code-bg-dark: $color-gray-700;
+
+$color-badge-label-light: $color-white;
+$color-badge-label-dark: $color-gray-200;
+
+$color-badge-bg-light: rgba($color-black, $opacity-strong);
+$color-badge-bg-dark: rgba($color-white, $opacity-faint);
 
 $color-btn-label-monochrome-light: $color-gray-700;
 $color-btn-label-monochrome-dark: $color-gray-200;

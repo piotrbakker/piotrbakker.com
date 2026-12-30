@@ -64,6 +64,23 @@
   }
 }
 
+// Badges
+.badge-label-primary {
+  color: $color-badge-label-light;
+
+  @media (prefers-color-scheme: dark) {
+    color: $color-badge-label-dark;
+  }
+}
+
+.badge-bg-primary {
+  background-color: $color-badge-bg-light;
+
+  @media (prefers-color-scheme: dark) {
+    background-color: $color-badge-bg-dark;
+  }
+}
+
 // Modals
 .modal-fade-opacity {
   .modal-dialog {

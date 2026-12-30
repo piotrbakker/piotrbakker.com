@@ -2,7 +2,7 @@
 Image Grid Include
 - columns: column classes (default: "col-12 col-md-4")
 - margins: bottom margin class (optional, e.g. "mb-5")
-- images: array of image objects (src, alt, optional dark_src)
+- images: array of image objects (src, alt, optional dark_src, optional label shown as a pill above the image)
 - classes: additional image classes (default: "rounded-3")
 - caption: figure caption (optional)
 {% endcomment %}
@@ -11,6 +11,11 @@ Image Grid Include
   <div class="row gx-4 gx-xl-5 gy-4 gy-xl-5">
     {% for image in include.images %}
       <div class="{{ include.columns | default: 'col-12 col-md-4' }}">
+        {% if image.label %}
+          <div class="mb-3 text-center">
+            <span class="badge rounded-pill fw-normal badge-label-primary badge-bg-primary text-monospaced">{{ image.label }}</span>
+          </div>
+        {% endif %}
         {% if image.dark_src %}
           <picture>
             <source srcset="{{ image.dark_src }}" media="(prefers-color-scheme: dark)">
