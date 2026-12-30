@@ -74,9 +74,15 @@ og_image: "https://piotrbakker.com/assets/img/crater.tools/content.light-crater-
         <div class="p-4 p-lg-5 content-bg-dotted">
           {% include image-grid.html
              columns="col-6 col-lg-3"
-             images=crater_tools_project.conversions_iterations
+             margins="mb-5"
+             images=crater_tools_project.conversions_form_iterations
              classes="rounded-2 border-radius-lg-3 border-radius-xl-4"
-             caption="Iterations of the conversion form and the list of unit types in Conversions." %}
+             caption="Iterations of the conversion form in Conversions." %}
+          {% include image-grid.html
+             columns="col-6 col-lg-3"
+             images=crater_tools_project.conversions_list_iterations
+             classes="rounded-2 border-radius-lg-3 border-radius-xl-4"
+             caption="Iterations of the list of unit types in Conversions." %}
         </div>
       </div>
     </div>
@@ -139,9 +145,15 @@ og_image: "https://piotrbakker.com/assets/img/crater.tools/content.light-crater-
         <div class="p-4 p-lg-5 content-bg-dotted">
           {% include image-grid.html
              columns="col-6 col-lg-3"
-             images=crater_tools_project.cyclical_iterations
+             margins="mb-5"
+             images=crater_tools_project.cyclical_list_iterations
              classes="rounded-2 border-radius-lg-3 border-radius-xl-4"
-             caption="Iterations of Cyclical’s list and detail views, from version 0.2 to 1.0." %}
+             caption="Iterations of Cyclical’s list view, from version 0.2 to 1.0." %}
+          {% include image-grid.html
+             columns="col-6 col-lg-3"
+             images=crater_tools_project.cyclical_detail_iterations
+             classes="rounded-2 border-radius-lg-3 border-radius-xl-4"
+             caption="Iterations of Cyclical’s detail view, from version 0.2 to 1.0." %}
         </div>
       </div>
     </div>
