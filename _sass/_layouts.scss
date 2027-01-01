@@ -1,0 +1,68 @@
+@import 'variables';
+@import 'mixins';
+
+// Case study
+
+// Matches Bootstrap's default column gutter
+$case-study-gutter: $spacing-md;
+
+.case-study-body {
+  margin-inline: -$case-study-gutter;
+
+  // Matches col-12 col-lg-10 col-xl-8 pe-lg-5
+  > * {
+    margin-inline: auto;
+    padding-inline: $case-study-gutter;
+
+    @media (min-width: $breakpoint-lg) {
+      width: calc(100% * 10 / 12);
+      padding-right: $spacing-4xl;
+    }
+
+    @media (min-width: $breakpoint-xl) {
+      width: calc(100% * 8 / 12);
+    }
+  }
+
+  > h2 {
+    @extend .text-style-primary;
+    @include sans-serif;
+    margin-top: $spacing-xl;
+    font-weight: 700;
+  }
+
+  > p,
+  > ul {
+    @extend .text-style-primary;
+    @include serif;
+    font-size: 1.25rem;
+  }
+
+  > p:first-child {
+    font-size: calc(1.275rem + 0.3vw);
+
+    @media (min-width: $breakpoint-xl) {
+      font-size: 1.5rem;
+    }
+  }
+
+  > ul {
+    padding-left: calc(#{$spacing-2xl} + #{$case-study-gutter});
+  }
+
+  > p a,
+  > ul a {
+    @extend .text-link;
+    @extend .text-link-primary;
+  }
+
+  // Top margins include the 1rem that collapses with the preceding paragraph
+  > .case-study-panel {
+    width: auto;
+    margin: ($spacing-lg + $spacing-sm) $case-study-gutter 0;
+
+    @media (min-width: $breakpoint-lg) {
+      margin-top: $spacing-lg + $spacing-xl;
+    }
+  }
+}
